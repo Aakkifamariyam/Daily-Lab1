@@ -1,0 +1,6 @@
+{
+  "name": "Daily Lab",
+  "description": "An intelligent AI learning, study, and research assistant website for students and researchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
